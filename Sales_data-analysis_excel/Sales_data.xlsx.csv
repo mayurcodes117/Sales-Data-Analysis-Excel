@@ -1,0 +1,251 @@
+﻿Order_ID,Date,Month,Region,City,Salesperson,Category,Product,Quantity,Unit_Price_INR,Discount_Percent,Sales_INR,Payment_Mode,Sales_Channel
+ORD0157,01-01-2026,January,East,Kolkata,Anaya,Home & Kitchen,Electric Kettle,5,1400,15,5950,Credit Card,Marketplace
+ORD0215,02-01-2026,January,North,Lucknow,Meera,Clothing,T-Shirt,7,599,10,3773.7,Net Banking,Online
+ORD0033,02-01-2026,January,West,Mumbai,Anaya,Electronics,Monitor,5,9500,0,47500,Credit Card,Marketplace
+ORD0247,03-01-2026,January,South,Kochi,Ishaan,Clothing,Jacket,2,2799,0,5598,Cash,Store
+ORD0131,04-01-2026,January,South,Chennai,Sara,Clothing,Jacket,6,2799,0,16794,Cash,Online
+ORD0234,04-01-2026,January,East,Bhubaneswar,Rohan,Electronics,Headphones,2,1800,0,3600,Credit Card,Marketplace
+ORD0208,04-01-2026,January,North,Jaipur,Ishaan,Home & Kitchen,Vacuum Cleaner,6,7200,5,41040,Cash,Online
+ORD0101,05-01-2026,January,West,Ahmedabad,Aarav,Clothing,T-Shirt,7,599,10,3773.7,Net Banking,Marketplace
+ORD0029,05-01-2026,January,East,Bhubaneswar,Sara,Clothing,Sneakers,6,3499,0,20994,Net Banking,Marketplace
+ORD0066,06-01-2026,January,West,Ahmedabad,Meera,Clothing,Jacket,5,2799,20,11196,UPI,Online
+ORD0236,09-01-2026,January,East,Ranchi,Ishaan,Electronics,Headphones,7,1800,0,12600,Net Banking,Store
+ORD0231,09-01-2026,January,West,Ahmedabad,Ishaan,Sports,Yoga Mat,4,799,5,3036.2,Net Banking,Marketplace
+ORD0067,09-01-2026,January,East,Ranchi,Diya,Home & Kitchen,Vacuum Cleaner,8,7200,15,48960,Debit Card,Online
+ORD0194,10-01-2026,January,East,Bhubaneswar,Sara,Home & Kitchen,Mixer,2,3200,5,6080,Debit Card,Store
+ORD0018,11-01-2026,January,East,Kolkata,Meera,Home & Kitchen,Electric Kettle,2,1400,10,2520,Net Banking,Online
+ORD0107,13-01-2026,January,West,Surat,Anaya,Clothing,T-Shirt,4,599,15,2036.6,Net Banking,Online
+ORD0152,14-01-2026,January,South,Kochi,Rohan,Electronics,Keyboard,8,1200,10,8640,UPI,Store
+ORD0173,14-01-2026,January,South,Bengaluru,Anaya,Home & Kitchen,Electric Kettle,4,1400,15,4760,Net Banking,Marketplace
+ORD0153,15-01-2026,January,West,Pune,Anaya,Sports,Yoga Mat,6,799,5,4554.3,UPI,Marketplace
+ORD0168,17-01-2026,January,North,Jaipur,Kabir,Clothing,Jacket,7,2799,20,15674.4,Cash,Store
+ORD0110,17-01-2026,January,South,Kochi,Anaya,Electronics,Monitor,7,9500,10,59850,Credit Card,Store
+ORD0162,19-01-2026,January,North,Chandigarh,Meera,Clothing,Sneakers,8,3499,10,25192.8,Debit Card,Store
+ORD0092,19-01-2026,January,West,Surat,Kabir,Sports,Football,3,999,15,2547.45,Net Banking,Marketplace
+ORD0139,20-01-2026,January,North,Chandigarh,Aarav,Electronics,Mouse,8,650,15,4420,Debit Card,Store
+ORD0132,22-01-2026,January,South,Kochi,Rohan,Home & Kitchen,Cookware Set,2,2600,15,4420,UPI,Store
+ORD0041,23-01-2026,January,West,Surat,Rohan,Electronics,Monitor,4,9500,10,34200,UPI,Marketplace
+ORD0108,24-01-2026,January,North,Lucknow,Aarav,Clothing,Sneakers,2,3499,5,6648.1,Debit Card,Store
+ORD0011,25-01-2026,January,East,Patna,Diya,Home & Kitchen,Electric Kettle,8,1400,0,11200,Credit Card,Marketplace
+ORD0026,26-01-2026,January,West,Pune,Sara,Electronics,Headphones,6,1800,0,10800,Net Banking,Marketplace
+ORD0115,27-01-2026,January,West,Pune,Kabir,Clothing,T-Shirt,3,599,10,1617.3,Cash,Marketplace
+ORD0021,28-01-2026,January,North,Lucknow,Diya,Clothing,Sneakers,7,3499,15,20819.05,UPI,Store
+ORD0130,29-01-2026,January,East,Patna,Aarav,Electronics,Keyboard,7,1200,20,6720,Credit Card,Store
+ORD0027,04-02-2026,February,South,Bengaluru,Meera,Electronics,Keyboard,2,1200,20,1920,Cash,Online
+ORD0159,04-02-2026,February,North,Lucknow,Anaya,Clothing,Jacket,1,2799,10,2519.1,Credit Card,Marketplace
+ORD0030,05-02-2026,February,North,Delhi,Meera,Home & Kitchen,Cookware Set,3,2600,10,7020,Debit Card,Store
+ORD0062,05-02-2026,February,West,Mumbai,Anaya,Electronics,Mouse,7,650,10,4095,UPI,Store
+ORD0034,08-02-2026,February,West,Pune,Kabir,Sports,Football,1,999,0,999,Net Banking,Online
+ORD0241,08-02-2026,February,North,Jaipur,Ishaan,Home & Kitchen,Vacuum Cleaner,5,7200,0,36000,Net Banking,Marketplace
+ORD0141,13-02-2026,February,East,Bhubaneswar,Kabir,Electronics,Monitor,2,9500,10,17100,UPI,Online
+ORD0095,16-02-2026,February,East,Kolkata,Rohan,Electronics,Keyboard,5,1200,5,5700,UPI,Marketplace
+ORD0145,17-02-2026,February,North,Chandigarh,Rohan,Sports,Cricket Bat,3,2200,20,5280,Net Banking,Store
+ORD0183,19-02-2026,February,East,Kolkata,Aarav,Clothing,Sneakers,4,3499,5,13296.2,Debit Card,Store
+ORD0004,19-02-2026,February,South,Chennai,Anaya,Clothing,T-Shirt,2,599,15,1018.3,Debit Card,Marketplace
+ORD0230,20-02-2026,February,West,Ahmedabad,Sara,Clothing,Jacket,8,2799,15,19033.2,Debit Card,Online
+ORD0023,20-02-2026,February,West,Surat,Aarav,Home & Kitchen,Mixer,8,3200,20,20480,Net Banking,Online
+ORD0201,21-02-2026,February,South,Chennai,Rohan,Electronics,Keyboard,4,1200,0,4800,Debit Card,Marketplace
+ORD0136,22-02-2026,February,North,Jaipur,Kabir,Clothing,Jacket,3,2799,5,7977.15,Debit Card,Online
+ORD0001,22-02-2026,February,North,Delhi,Diya,Clothing,Jeans,4,1599,5,6076.2,Net Banking,Store
+ORD0100,24-02-2026,February,West,Surat,Meera,Clothing,Jeans,7,1599,15,9514.05,Cash,Marketplace
+ORD0040,25-02-2026,February,North,Delhi,Rohan,Clothing,Jeans,5,1599,0,7995,Debit Card,Marketplace
+ORD0114,26-02-2026,February,North,Chandigarh,Aarav,Home & Kitchen,Electric Kettle,5,1400,5,6650,Credit Card,Online
+ORD0073,28-02-2026,February,East,Patna,Diya,Home & Kitchen,Mixer,5,3200,15,13600,Cash,Store
+ORD0133,28-02-2026,February,North,Chandigarh,Rohan,Sports,Football,7,999,10,6293.7,UPI,Store
+ORD0106,05-03-2026,March,West,Mumbai,Sara,Sports,Yoga Mat,5,799,20,3196,Debit Card,Marketplace
+ORD0043,07-03-2026,March,West,Surat,Meera,Clothing,Sneakers,5,3499,20,13996,Cash,Marketplace
+ORD0218,07-03-2026,March,South,Hyderabad,Meera,Electronics,Keyboard,7,1200,20,6720,UPI,Online
+ORD0214,09-03-2026,March,South,Kochi,Rohan,Electronics,Monitor,1,9500,15,8075,Cash,Marketplace
+ORD0031,10-03-2026,March,South,Kochi,Ishaan,Clothing,T-Shirt,5,599,0,2995,UPI,Online
+ORD0056,11-03-2026,March,South,Bengaluru,Sara,Sports,Yoga Mat,2,799,15,1358.3,Credit Card,Online
+ORD0105,14-03-2026,March,East,Patna,Meera,Clothing,T-Shirt,8,599,0,4792,Cash,Marketplace
+ORD0167,15-03-2026,March,North,Delhi,Sara,Sports,Cricket Bat,3,2200,0,6600,UPI,Online
+ORD0093,15-03-2026,March,West,Mumbai,Rohan,Sports,Yoga Mat,8,799,0,6392,Credit Card,Online
+ORD0242,15-03-2026,March,North,Jaipur,Rohan,Clothing,T-Shirt,4,599,20,1916.8,UPI,Store
+ORD0046,17-03-2026,March,West,Mumbai,Aarav,Home & Kitchen,Cookware Set,4,2600,5,9880,UPI,Online
+ORD0237,18-03-2026,March,North,Lucknow,Meera,Home & Kitchen,Mixer,2,3200,20,5120,Credit Card,Marketplace
+ORD0211,20-03-2026,March,West,Ahmedabad,Sara,Home & Kitchen,Electric Kettle,3,1400,15,3570,Net Banking,Store
+ORD0176,20-03-2026,March,South,Chennai,Ishaan,Sports,Yoga Mat,2,799,20,1278.4,Credit Card,Online
+ORD0121,20-03-2026,March,North,Chandigarh,Sara,Sports,Cricket Bat,5,2200,10,9900,UPI,Online
+ORD0076,22-03-2026,March,North,Delhi,Meera,Home & Kitchen,Electric Kettle,5,1400,0,7000,Credit Card,Marketplace
+ORD0013,22-03-2026,March,North,Chandigarh,Sara,Clothing,T-Shirt,5,599,15,2545.75,UPI,Marketplace
+ORD0184,23-03-2026,March,East,Bhubaneswar,Sara,Home & Kitchen,Cookware Set,6,2600,5,14820,Net Banking,Store
+ORD0151,24-03-2026,March,East,Patna,Ishaan,Electronics,Headphones,5,1800,0,9000,Cash,Marketplace
+ORD0083,24-03-2026,March,East,Patna,Anaya,Sports,Cricket Bat,6,2200,0,13200,Cash,Marketplace
+ORD0036,25-03-2026,March,South,Bengaluru,Kabir,Clothing,Sneakers,3,3499,5,9972.15,Cash,Online
+ORD0079,26-03-2026,March,South,Chennai,Ishaan,Clothing,Jeans,2,1599,0,3198,Net Banking,Marketplace
+ORD0135,28-03-2026,March,North,Lucknow,Diya,Clothing,Jacket,4,2799,10,10076.4,Net Banking,Marketplace
+ORD0149,10-04-2026,April,West,Surat,Anaya,Home & Kitchen,Electric Kettle,5,1400,15,5950,Net Banking,Store
+ORD0177,11-04-2026,April,West,Pune,Ishaan,Clothing,Jacket,2,2799,10,5038.2,Credit Card,Marketplace
+ORD0028,15-04-2026,April,South,Bengaluru,Anaya,Electronics,Monitor,6,9500,10,51300,Credit Card,Store
+ORD0220,16-04-2026,April,South,Bengaluru,Diya,Electronics,Monitor,1,9500,5,9025,UPI,Marketplace
+ORD0009,19-04-2026,April,South,Bengaluru,Anaya,Clothing,Sneakers,5,3499,0,17495,Credit Card,Marketplace
+ORD0228,19-04-2026,April,South,Kochi,Meera,Home & Kitchen,Cookware Set,5,2600,0,13000,UPI,Marketplace
+ORD0024,20-04-2026,April,North,Jaipur,Rohan,Home & Kitchen,Vacuum Cleaner,8,7200,15,48960,UPI,Online
+ORD0113,21-04-2026,April,South,Chennai,Meera,Home & Kitchen,Mixer,4,3200,20,10240,Debit Card,Online
+ORD0058,25-04-2026,April,West,Mumbai,Diya,Sports,Yoga Mat,1,799,10,719.1,UPI,Online
+ORD0087,26-04-2026,April,South,Chennai,Diya,Clothing,T-Shirt,7,599,0,4193,Cash,Online
+ORD0038,27-04-2026,April,East,Bhubaneswar,Meera,Home & Kitchen,Vacuum Cleaner,6,7200,10,38880,UPI,Marketplace
+ORD0081,28-04-2026,April,North,Lucknow,Aarav,Clothing,Jacket,1,2799,0,2799,Debit Card,Marketplace
+ORD0069,29-04-2026,April,West,Ahmedabad,Diya,Sports,Cricket Bat,5,2200,10,9900,Credit Card,Store
+ORD0006,30-04-2026,April,South,Bengaluru,Diya,Electronics,Keyboard,5,1200,0,6000,Cash,Store
+ORD0134,05-05-2026,May,South,Kochi,Rohan,Clothing,T-Shirt,7,599,0,4193,Net Banking,Store
+ORD0064,06-05-2026,May,West,Surat,Diya,Sports,Football,5,999,10,4495.5,Debit Card,Store
+ORD0010,07-05-2026,May,East,Ranchi,Ishaan,Sports,Dumbbells,5,1499,5,7120.25,Net Banking,Store
+ORD0074,08-05-2026,May,North,Delhi,Diya,Home & Kitchen,Electric Kettle,5,1400,0,7000,Net Banking,Store
+ORD0170,14-05-2026,May,North,Jaipur,Sara,Sports,Football,2,999,10,1798.2,Credit Card,Marketplace
+ORD0246,18-05-2026,May,East,Kolkata,Kabir,Clothing,Jeans,2,1599,0,3198,Cash,Marketplace
+ORD0128,20-05-2026,May,North,Delhi,Sara,Home & Kitchen,Electric Kettle,1,1400,0,1400,Cash,Store
+ORD0125,20-05-2026,May,South,Kochi,Ishaan,Electronics,Mouse,1,650,5,617.5,Debit Card,Store
+ORD0080,20-05-2026,May,West,Surat,Sara,Electronics,Monitor,5,9500,15,40375,Cash,Online
+ORD0198,21-05-2026,May,South,Kochi,Ishaan,Clothing,Sneakers,6,3499,20,16795.2,UPI,Marketplace
+ORD0044,27-05-2026,May,East,Bhubaneswar,Meera,Clothing,Sneakers,1,3499,10,3149.1,Cash,Marketplace
+ORD0199,28-05-2026,May,East,Ranchi,Diya,Clothing,Jeans,5,1599,0,7995,Debit Card,Store
+ORD0123,28-05-2026,May,West,Mumbai,Ishaan,Sports,Cricket Bat,7,2200,0,15400,Debit Card,Online
+ORD0249,30-05-2026,May,North,Chandigarh,Rohan,Electronics,Mouse,7,650,0,4550,Cash,Online
+ORD0161,31-05-2026,May,East,Bhubaneswar,Meera,Home & Kitchen,Mixer,8,3200,0,25600,UPI,Online
+ORD0197,02-06-2026,June,West,Surat,Meera,Home & Kitchen,Electric Kettle,5,1400,20,5600,Debit Card,Store
+ORD0191,03-06-2026,June,South,Hyderabad,Anaya,Clothing,Jeans,7,1599,20,8954.4,Net Banking,Marketplace
+ORD0250,04-06-2026,June,South,Chennai,Ishaan,Sports,Dumbbells,3,1499,10,4047.3,Cash,Online
+ORD0015,07-06-2026,June,North,Chandigarh,Meera,Sports,Yoga Mat,2,799,10,1438.2,UPI,Online
+ORD0060,09-06-2026,June,East,Patna,Diya,Clothing,Jeans,2,1599,5,3038.1,Net Banking,Online
+ORD0042,10-06-2026,June,South,Hyderabad,Diya,Sports,Yoga Mat,6,799,20,3835.2,Debit Card,Marketplace
+ORD0169,10-06-2026,June,West,Surat,Ishaan,Electronics,Keyboard,6,1200,15,6120,Credit Card,Online
+ORD0084,11-06-2026,June,East,Patna,Ishaan,Sports,Yoga Mat,8,799,0,6392,Debit Card,Online
+ORD0051,13-06-2026,June,East,Kolkata,Diya,Clothing,Jeans,5,1599,10,7195.5,Credit Card,Online
+ORD0229,14-06-2026,June,East,Bhubaneswar,Ishaan,Home & Kitchen,Vacuum Cleaner,4,7200,20,23040,Cash,Store
+ORD0096,16-06-2026,June,North,Lucknow,Aarav,Home & Kitchen,Cookware Set,1,2600,0,2600,Debit Card,Store
+ORD0065,16-06-2026,June,South,Kochi,Kabir,Sports,Cricket Bat,1,2200,15,1870,Cash,Online
+ORD0019,19-06-2026,June,North,Delhi,Diya,Electronics,Keyboard,2,1200,0,2400,Net Banking,Online
+ORD0226,19-06-2026,June,East,Bhubaneswar,Diya,Sports,Dumbbells,5,1499,5,7120.25,Cash,Store
+ORD0057,22-06-2026,June,West,Surat,Rohan,Clothing,Jeans,8,1599,10,11512.8,Debit Card,Store
+ORD0160,23-06-2026,June,North,Chandigarh,Kabir,Home & Kitchen,Mixer,6,3200,20,15360,Cash,Marketplace
+ORD0120,23-06-2026,June,North,Jaipur,Sara,Sports,Football,4,999,15,3396.6,Cash,Store
+ORD0244,24-06-2026,June,West,Mumbai,Rohan,Electronics,Monitor,4,9500,0,38000,Debit Card,Online
+ORD0099,26-06-2026,June,North,Lucknow,Ishaan,Clothing,Jeans,2,1599,15,2718.3,Cash,Marketplace
+ORD0039,29-06-2026,June,South,Kochi,Rohan,Clothing,Jacket,2,2799,10,5038.2,Net Banking,Store
+ORD0233,30-06-2026,June,West,Ahmedabad,Kabir,Sports,Football,8,999,5,7592.4,Credit Card,Marketplace
+ORD0166,30-06-2026,June,East,Bhubaneswar,Rohan,Sports,Cricket Bat,8,2200,0,17600,Debit Card,Marketplace
+ORD0103,06-07-2026,July,North,Delhi,Kabir,Clothing,Sneakers,1,3499,20,2799.2,UPI,Store
+ORD0035,06-07-2026,July,West,Pune,Aarav,Sports,Dumbbells,1,1499,10,1349.1,Debit Card,Online
+ORD0104,07-07-2026,July,West,Surat,Ishaan,Home & Kitchen,Electric Kettle,3,1400,20,3360,Credit Card,Store
+ORD0127,09-07-2026,July,South,Kochi,Ishaan,Sports,Football,6,999,5,5694.3,Debit Card,Marketplace
+ORD0109,09-07-2026,July,North,Delhi,Rohan,Home & Kitchen,Electric Kettle,7,1400,15,8330,Net Banking,Marketplace
+ORD0014,11-07-2026,July,West,Pune,Kabir,Electronics,Mouse,4,650,5,2470,Net Banking,Marketplace
+ORD0245,12-07-2026,July,West,Surat,Rohan,Sports,Dumbbells,6,1499,20,7195.2,Credit Card,Marketplace
+ORD0217,13-07-2026,July,South,Chennai,Rohan,Sports,Cricket Bat,7,2200,15,13090,UPI,Marketplace
+ORD0239,14-07-2026,July,South,Hyderabad,Rohan,Electronics,Headphones,2,1800,15,3060,Net Banking,Store
+ORD0232,14-07-2026,July,East,Patna,Meera,Home & Kitchen,Electric Kettle,6,1400,5,7980,Cash,Marketplace
+ORD0091,16-07-2026,July,East,Ranchi,Meera,Clothing,Jeans,4,1599,20,5116.8,Cash,Online
+ORD0142,18-07-2026,July,East,Ranchi,Rohan,Home & Kitchen,Cookware Set,6,2600,10,14040,Debit Card,Marketplace
+ORD0174,23-07-2026,July,West,Surat,Sara,Home & Kitchen,Mixer,2,3200,10,5760,Net Banking,Store
+ORD0163,24-07-2026,July,North,Chandigarh,Sara,Clothing,T-Shirt,6,599,15,3054.9,Cash,Store
+ORD0187,26-07-2026,July,North,Delhi,Anaya,Sports,Dumbbells,5,1499,10,6745.5,UPI,Store
+ORD0238,27-07-2026,July,West,Ahmedabad,Sara,Clothing,Sneakers,2,3499,10,6298.2,Net Banking,Online
+ORD0052,28-07-2026,July,South,Kochi,Anaya,Home & Kitchen,Electric Kettle,2,1400,15,2380,Net Banking,Store
+ORD0224,29-07-2026,July,East,Kolkata,Kabir,Clothing,Sneakers,6,3499,15,17844.9,Debit Card,Store
+ORD0148,30-07-2026,July,South,Chennai,Anaya,Home & Kitchen,Electric Kettle,8,1400,0,11200,Credit Card,Store
+ORD0089,01-08-2026,August,South,Kochi,Anaya,Home & Kitchen,Electric Kettle,2,1400,10,2520,Net Banking,Store
+ORD0179,02-08-2026,August,North,Delhi,Aarav,Electronics,Mouse,4,650,20,2080,Cash,Marketplace
+ORD0025,05-08-2026,August,East,Kolkata,Sara,Sports,Cricket Bat,8,2200,10,15840,Credit Card,Online
+ORD0164,06-08-2026,August,South,Kochi,Diya,Sports,Cricket Bat,5,2200,0,11000,Cash,Marketplace
+ORD0075,08-08-2026,August,South,Kochi,Ishaan,Sports,Football,5,999,20,3996,Net Banking,Marketplace
+ORD0129,09-08-2026,August,East,Ranchi,Diya,Clothing,Jeans,2,1599,10,2878.2,Debit Card,Marketplace
+ORD0063,11-08-2026,August,East,Kolkata,Kabir,Sports,Cricket Bat,8,2200,5,16720,Net Banking,Marketplace
+ORD0086,13-08-2026,August,East,Kolkata,Sara,Home & Kitchen,Cookware Set,3,2600,10,7020,UPI,Online
+ORD0221,13-08-2026,August,North,Lucknow,Meera,Electronics,Keyboard,1,1200,15,1020,Net Banking,Online
+ORD0138,15-08-2026,August,West,Ahmedabad,Ishaan,Home & Kitchen,Vacuum Cleaner,2,7200,15,12240,Debit Card,Marketplace
+ORD0212,17-08-2026,August,East,Ranchi,Anaya,Home & Kitchen,Electric Kettle,2,1400,20,2240,UPI,Marketplace
+ORD0022,18-08-2026,August,West,Mumbai,Kabir,Home & Kitchen,Electric Kettle,4,1400,20,4480,Cash,Online
+ORD0248,18-08-2026,August,West,Mumbai,Rohan,Home & Kitchen,Mixer,3,3200,15,8160,UPI,Online
+ORD0171,20-08-2026,August,West,Surat,Kabir,Home & Kitchen,Mixer,3,3200,0,9600,Cash,Online
+ORD0180,21-08-2026,August,West,Ahmedabad,Diya,Sports,Dumbbells,7,1499,10,9443.7,UPI,Online
+ORD0235,22-08-2026,August,South,Bengaluru,Anaya,Home & Kitchen,Mixer,4,3200,20,10240,UPI,Marketplace
+ORD0206,23-08-2026,August,East,Patna,Ishaan,Home & Kitchen,Mixer,6,3200,5,18240,Credit Card,Online
+ORD0219,24-08-2026,August,West,Surat,Anaya,Sports,Football,4,999,5,3796.2,Credit Card,Store
+ORD0098,25-08-2026,August,North,Lucknow,Ishaan,Home & Kitchen,Vacuum Cleaner,3,7200,5,20520,Cash,Store
+ORD0225,26-08-2026,August,South,Kochi,Aarav,Home & Kitchen,Electric Kettle,5,1400,5,6650,Net Banking,Store
+ORD0048,26-08-2026,August,North,Delhi,Aarav,Sports,Dumbbells,3,1499,20,3597.6,Net Banking,Online
+ORD0175,27-08-2026,August,East,Kolkata,Anaya,Home & Kitchen,Cookware Set,2,2600,15,4420,Credit Card,Marketplace
+ORD0012,28-08-2026,August,South,Kochi,Ishaan,Electronics,Monitor,7,9500,20,53200,Net Banking,Online
+ORD0077,29-08-2026,August,North,Jaipur,Ishaan,Electronics,Monitor,8,9500,20,60800,UPI,Online
+ORD0216,30-08-2026,August,North,Lucknow,Aarav,Clothing,T-Shirt,1,599,0,599,Debit Card,Store
+ORD0088,30-08-2026,August,South,Kochi,Meera,Clothing,Jacket,7,2799,15,16654.05,Cash,Marketplace
+ORD0020,31-08-2026,August,West,Surat,Rohan,Home & Kitchen,Electric Kettle,8,1400,5,10640,Credit Card,Online
+ORD0059,31-08-2026,August,South,Chennai,Diya,Electronics,Keyboard,4,1200,5,4560,Net Banking,Online
+ORD0045,31-08-2026,August,West,Surat,Kabir,Sports,Football,4,999,20,3196.8,UPI,Store
+ORD0190,31-08-2026,August,East,Kolkata,Sara,Electronics,Headphones,3,1800,10,4860,Credit Card,Marketplace
+ORD0117,03-09-2026,September,South,Bengaluru,Rohan,Clothing,Sneakers,1,3499,0,3499,Cash,Marketplace
+ORD0146,06-09-2026,September,North,Chandigarh,Meera,Clothing,Jeans,4,1599,10,5756.4,Credit Card,Online
+ORD0047,11-09-2026,September,East,Kolkata,Rohan,Sports,Football,4,999,15,3396.6,Credit Card,Online
+ORD0204,11-09-2026,September,North,Jaipur,Kabir,Sports,Dumbbells,1,1499,15,1274.15,Debit Card,Online
+ORD0185,16-09-2026,September,East,Patna,Sara,Sports,Yoga Mat,2,799,15,1358.3,Credit Card,Online
+ORD0188,16-09-2026,September,North,Jaipur,Sara,Clothing,Jacket,2,2799,15,4758.3,Net Banking,Store
+ORD0207,21-09-2026,September,West,Ahmedabad,Anaya,Home & Kitchen,Electric Kettle,7,1400,15,8330,UPI,Store
+ORD0085,23-09-2026,September,East,Kolkata,Anaya,Sports,Football,1,999,5,949.05,Net Banking,Store
+ORD0050,24-09-2026,September,South,Kochi,Sara,Sports,Cricket Bat,4,2200,10,7920,Credit Card,Store
+ORD0213,24-09-2026,September,North,Delhi,Sara,Home & Kitchen,Electric Kettle,3,1400,10,3780,UPI,Marketplace
+ORD0068,29-09-2026,September,East,Bhubaneswar,Anaya,Clothing,Jacket,8,2799,20,17913.6,Cash,Marketplace
+ORD0196,30-09-2026,September,West,Surat,Anaya,Sports,Cricket Bat,3,2200,15,5610,Net Banking,Store
+ORD0054,03-10-2026,October,East,Kolkata,Meera,Clothing,Jacket,7,2799,15,16654.05,Cash,Online
+ORD0090,03-10-2026,October,North,Chandigarh,Sara,Clothing,Sneakers,3,3499,15,8922.45,Debit Card,Store
+ORD0158,06-10-2026,October,East,Bhubaneswar,Aarav,Electronics,Mouse,2,650,20,1040,Cash,Store
+ORD0155,08-10-2026,October,North,Delhi,Rohan,Electronics,Mouse,4,650,5,2470,UPI,Store
+ORD0005,10-10-2026,October,West,Mumbai,Ishaan,Sports,Yoga Mat,7,799,0,5593,Net Banking,Store
+ORD0122,12-10-2026,October,North,Delhi,Aarav,Sports,Yoga Mat,6,799,5,4554.3,Net Banking,Marketplace
+ORD0124,12-10-2026,October,South,Chennai,Anaya,Sports,Dumbbells,2,1499,10,2698.2,UPI,Store
+ORD0223,13-10-2026,October,South,Chennai,Kabir,Sports,Cricket Bat,5,2200,0,11000,Cash,Marketplace
+ORD0189,13-10-2026,October,North,Jaipur,Anaya,Electronics,Monitor,6,9500,10,51300,Credit Card,Online
+ORD0182,15-10-2026,October,West,Ahmedabad,Diya,Sports,Dumbbells,6,1499,20,7195.2,Debit Card,Online
+ORD0137,16-10-2026,October,South,Chennai,Sara,Electronics,Keyboard,8,1200,15,8160,Net Banking,Marketplace
+ORD0140,20-10-2026,October,North,Delhi,Meera,Sports,Football,1,999,15,849.15,Debit Card,Marketplace
+ORD0072,21-10-2026,October,North,Chandigarh,Ishaan,Home & Kitchen,Vacuum Cleaner,2,7200,0,14400,Cash,Store
+ORD0193,26-10-2026,October,West,Mumbai,Sara,Sports,Cricket Bat,4,2200,0,8800,Credit Card,Marketplace
+ORD0082,27-10-2026,October,North,Jaipur,Rohan,Sports,Football,5,999,5,4745.25,Cash,Online
+ORD0070,29-10-2026,October,North,Jaipur,Ishaan,Home & Kitchen,Electric Kettle,8,1400,10,10080,UPI,Online
+ORD0116,31-10-2026,October,North,Delhi,Diya,Sports,Football,6,999,20,4795.2,Cash,Marketplace
+ORD0222,03-11-2026,November,North,Jaipur,Anaya,Clothing,Jeans,6,1599,20,7675.2,Credit Card,Store
+ORD0002,05-11-2026,November,North,Delhi,Aarav,Electronics,Keyboard,4,1200,20,3840,Net Banking,Online
+ORD0227,05-11-2026,November,North,Jaipur,Aarav,Electronics,Mouse,7,650,20,3640,UPI,Online
+ORD0178,06-11-2026,November,West,Mumbai,Anaya,Home & Kitchen,Electric Kettle,3,1400,20,3360,Net Banking,Online
+ORD0150,06-11-2026,November,East,Patna,Kabir,Sports,Football,3,999,5,2847.15,Debit Card,Online
+ORD0119,06-11-2026,November,West,Ahmedabad,Rohan,Sports,Cricket Bat,8,2200,20,14080,UPI,Marketplace
+ORD0181,07-11-2026,November,East,Ranchi,Kabir,Sports,Football,4,999,10,3596.4,Debit Card,Marketplace
+ORD0118,08-11-2026,November,North,Lucknow,Kabir,Sports,Yoga Mat,2,799,10,1438.2,UPI,Online
+ORD0049,10-11-2026,November,North,Lucknow,Rohan,Home & Kitchen,Vacuum Cleaner,6,7200,15,36720,Net Banking,Store
+ORD0147,13-11-2026,November,South,Bengaluru,Kabir,Clothing,T-Shirt,1,599,10,539.1,Net Banking,Store
+ORD0102,14-11-2026,November,East,Patna,Ishaan,Home & Kitchen,Cookware Set,4,2600,5,9880,Credit Card,Marketplace
+ORD0078,17-11-2026,November,West,Ahmedabad,Meera,Sports,Yoga Mat,4,799,10,2876.4,Cash,Online
+ORD0126,21-11-2026,November,North,Jaipur,Aarav,Home & Kitchen,Vacuum Cleaner,2,7200,5,13680,UPI,Marketplace
+ORD0008,24-11-2026,November,South,Chennai,Meera,Home & Kitchen,Vacuum Cleaner,7,7200,10,45360,Debit Card,Online
+ORD0156,24-11-2026,November,South,Hyderabad,Sara,Electronics,Headphones,4,1800,15,6120,UPI,Online
+ORD0112,25-11-2026,November,West,Pune,Aarav,Electronics,Monitor,2,9500,5,18050,UPI,Store
+ORD0205,25-11-2026,November,North,Chandigarh,Sara,Electronics,Mouse,5,650,15,2762.5,Credit Card,Marketplace
+ORD0240,27-11-2026,November,North,Delhi,Anaya,Home & Kitchen,Mixer,8,3200,15,21760,Net Banking,Online
+ORD0111,27-11-2026,November,East,Bhubaneswar,Anaya,Clothing,T-Shirt,6,599,20,2875.2,UPI,Store
+ORD0203,30-11-2026,November,South,Hyderabad,Meera,Clothing,Jacket,1,2799,0,2799,Net Banking,Marketplace
+ORD0202,01-12-2026,December,East,Kolkata,Sara,Home & Kitchen,Mixer,3,3200,15,8160,Cash,Marketplace
+ORD0186,01-12-2026,December,West,Mumbai,Sara,Electronics,Mouse,8,650,20,4160,Debit Card,Marketplace
+ORD0209,01-12-2026,December,East,Patna,Anaya,Clothing,Jacket,1,2799,10,2519.1,Credit Card,Online
+ORD0144,02-12-2026,December,South,Hyderabad,Rohan,Electronics,Keyboard,6,1200,10,6480,Credit Card,Marketplace
+ORD0016,04-12-2026,December,North,Delhi,Sara,Sports,Yoga Mat,3,799,5,2277.15,Net Banking,Online
+ORD0165,05-12-2026,December,South,Hyderabad,Ishaan,Clothing,T-Shirt,2,599,10,1078.2,Debit Card,Store
+ORD0055,09-12-2026,December,West,Surat,Rohan,Sports,Yoga Mat,7,799,10,5033.7,Credit Card,Store
+ORD0007,10-12-2026,December,East,Patna,Ishaan,Home & Kitchen,Cookware Set,6,2600,5,14820,UPI,Marketplace
+ORD0017,10-12-2026,December,West,Surat,Anaya,Home & Kitchen,Electric Kettle,5,1400,15,5950,Cash,Marketplace
+ORD0192,11-12-2026,December,East,Patna,Diya,Sports,Yoga Mat,6,799,10,4314.6,Cash,Marketplace
+ORD0094,12-12-2026,December,East,Patna,Rohan,Clothing,Sneakers,2,3499,10,6298.2,Debit Card,Marketplace
+ORD0143,14-12-2026,December,North,Chandigarh,Rohan,Electronics,Mouse,2,650,20,1040,Debit Card,Store
+ORD0097,16-12-2026,December,West,Surat,Kabir,Home & Kitchen,Electric Kettle,7,1400,20,7840,Credit Card,Online
+ORD0032,18-12-2026,December,South,Hyderabad,Ishaan,Clothing,Jeans,6,1599,5,9114.3,Net Banking,Store
+ORD0243,19-12-2026,December,South,Chennai,Diya,Sports,Cricket Bat,7,2200,5,14630,Net Banking,Marketplace
+ORD0061,20-12-2026,December,West,Surat,Meera,Sports,Dumbbells,2,1499,20,2398.4,UPI,Marketplace
+ORD0053,23-12-2026,December,East,Kolkata,Aarav,Home & Kitchen,Vacuum Cleaner,7,7200,20,40320,Net Banking,Store
+ORD0200,23-12-2026,December,West,Surat,Ishaan,Home & Kitchen,Electric Kettle,5,1400,20,5600,Credit Card,Online
+ORD0154,23-12-2026,December,West,Pune,Kabir,Home & Kitchen,Mixer,5,3200,15,13600,Cash,Store
+ORD0003,24-12-2026,December,East,Bhubaneswar,Rohan,Sports,Cricket Bat,1,2200,5,2090,Debit Card,Store
+ORD0037,26-12-2026,December,South,Hyderabad,Diya,Sports,Dumbbells,5,1499,5,7120.25,Cash,Online
+ORD0210,27-12-2026,December,North,Lucknow,Ishaan,Clothing,Jeans,7,1599,20,8954.4,UPI,Marketplace
+ORD0195,28-12-2026,December,South,Kochi,Kabir,Home & Kitchen,Vacuum Cleaner,8,7200,0,57600,Net Banking,Online
+ORD0071,29-12-2026,December,West,Pune,Kabir,Clothing,Jeans,5,1599,0,7995,Debit Card,Online
+ORD0172,31-12-2026,December,West,Ahmedabad,Kabir,Electronics,Mouse,5,650,5,3087.5,Debit Card,Marketplace
